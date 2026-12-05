@@ -1,3 +1,5 @@
+[![CI](https://github.com/iliasskjaja/ev-fast-charger-and-v2g-microgrid-ems/actions/workflows/ci.yml/badge.svg)](https://github.com/iliasskjaja/ev-fast-charger-and-v2g-microgrid-ems/actions/workflows/ci.yml)
+
 # 150 kW Solar-Assisted CCS2 DC Fast-Charging Station with Bidirectional V2G Microgrid
 
 A grid-connected 150 kW EV fast-charging station with a 200 kWp PV canopy, a

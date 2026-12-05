@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install numpy scipy pandas matplotlib
+      - name: Byte-compile and import the model modules
+        run: |
+          python -m compileall -q src app.py scripts
+          python -c "from src import ems_v2g_controller, power_converters, battery_model, ocpp_telemetry"
