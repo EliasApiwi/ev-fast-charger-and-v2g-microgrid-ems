@@ -167,3 +167,7 @@ three-point approximation, and the OCPP/ISO 15118 traffic is a scripted
 session that exercises the state machine rather than a real stack against a
 CSMS. Efficiency, PF and THD figures are the design targets the parameter set
 was built around and are reproduced consistently by the code.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Author: Iliass Kjaja, electrical engineering and automation student. This is a simulation and teaching project, not a certified engineering tool.
