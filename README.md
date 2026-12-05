@@ -158,9 +158,9 @@ droop response); the EV discharges 47 kWh back to the site between 17:00 and
 | BESS throughput | 0.6 equivalent cycles |
 | Energy cost at 0.318 €/kWh peak | 47.6 €/day |
 
-## Model honesty
+## Model scope
 
-These are design-study models, not hardware validation. The converters are
+These are design-study models. The converters are
 averaged or closed-form (no switching-level simulation), the battery is a
 lumped Rint model with a single thermal node, the PV model is the standard
 three-point approximation, and the OCPP/ISO 15118 traffic is a scripted
@@ -170,4 +170,4 @@ was built around and are reproduced consistently by the code.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Author: Iliass Kjaja, electrical engineering and automation student. This is a simulation and teaching project, not a certified engineering tool.
+MIT, see [LICENSE](LICENSE). Author: Iliass Kjaja, electrical engineering and automation student.
